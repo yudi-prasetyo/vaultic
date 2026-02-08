@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vaultic</string>
+    
+    <!-- Navigation -->
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_income">Income</string>
+    
+    <!-- Scanner -->
+    <string name="scanner_title">Scan Receipt</string>
+    <string name="scanner_permission_title">Camera Permission Required</string>
+    <string name="scanner_permission_message">Vaultic needs camera access to scan receipts</string>
+    <string name="scanner_permission_denied">Camera permission was denied</string>
+    <string name="scanner_processing">Processing receipt…</string>
+    <string name="scanner_capture">Capture</string>
+    <string name="scanner_edit_receipt">Edit Receipt Details</string>
+    <string name="scanner_merchant">Merchant</string>
+    <string name="scanner_date">Date</string>
+    <string name="scanner_items">Items</string>
+    <string name="scanner_total">Total</string>
+    <string name="scanner_save">Save</string>
+    <string name="scanner_cancel">Cancel</string>
+    <string name="scanner_add_item">Add Item</string>
+    <string name="scanner_item_name">Item Name</string>
+    <string name="scanner_item_price">Price</string>
+    <string name="scanner_ocr_error">Failed to process receipt. Please try again.</string>
+    
+    <!-- Income -->
+    <string name="income_title">Add Income</string>
+    <string name="income_amount">Amount</string>
+    <string name="income_source">Source</string>
+    <string name="income_date">Date</string>
+    <string name="income_notes">Notes (optional)</string>
+    <string name="income_save">Save Income</string>
+    <string name="income_source_salary">Salary</string>
+    <string name="income_source_freelance">Freelance</string>
+    <string name="income_source_investment">Investment</string>
+    <string name="income_source_gift">Gift</string>
+    <string name="income_source_other">Other</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_total_income">Total Income</string>
+    <string name="dashboard_total_expenses">Total Expenses</string>
+    <string name="dashboard_balance">Balance</string>
+    <string name="dashboard_recent_transactions">Recent Transactions</string>
+    <string name="dashboard_monthly_income">Monthly Income</string>
+    <string name="dashboard_monthly_expenses">Monthly Expenses</string>
+    <string name="dashboard_empty_state">No transactions yet. Start by scanning a receipt or adding income!</string>
+    
+    <!-- Common -->
+    <string name="common_save">Save</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_edit">Edit</string>
+    <string name="common_error">Error</string>
+    <string name="common_success">Success</string>
+    <string name="common_loading">Loading…</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_empty">No data available</string>
+    <string name="common_amount">$%.2f</string>
+    <string name="common_date_format">MMM dd, yyyy</string>
+    
+    <!-- Validation -->
+    <string name="validation_empty_amount">Please enter an amount</string>
+    <string name="validation_invalid_amount">Please enter a valid amount</string>
+    <string name="validation_empty_merchant">Please enter merchant name</string>
+    <string name="validation_empty_items">Please add at least one item</string>
+    <string name="validation_empty_source">Please select a source</string>
+</resources>
